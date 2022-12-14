@@ -2,7 +2,8 @@ https://www.consilium.europa.eu/en/press/press-releases/2022/12/06/artificial-in
 
 
 Council of the EU Press release 6 December 2022 10:20
-Artificial Intelligence Act: Council calls for promoting safe AI that respects fundamental rights
+
+**Artificial Intelligence Act: Council calls for promoting safe AI that respects fundamental rights**
 
 The Council has adopted its common position (‘general approach’) on the Artificial Intelligence Act. Its aim is to ensure that artificial intelligence (AI) systems placed on the EU market and used in the Union are safe and respect existing law on fundamental rights and Union values.
 
