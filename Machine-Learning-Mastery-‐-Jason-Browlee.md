@@ -1,0 +1,1 @@
+https://machinelearningmastery.com/building-an-image-classifier-with-a-single-layer-neural-network-in-pytorch/
